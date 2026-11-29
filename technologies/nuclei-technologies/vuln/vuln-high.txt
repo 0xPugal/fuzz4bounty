@@ -1372,3 +1372,5 @@
 /api/version
 /api/4/args
 /config/runtime
+/graph_image.php?local_graph_id=1&rra_id=0&show_source=1&graph_theme=midwinter/.
+/login_check

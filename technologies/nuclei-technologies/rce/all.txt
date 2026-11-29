@@ -322,3 +322,12 @@
 /api/v1/main/flows/{{namespace}}/ordinary
 /api/v1/main/flows/{{namespace}}/configs
 /%5B:local:/etc%5D/passwd
+/modules/mod_virtuemart_cart/mod_virtuemart_cart.xml
+/index.php?option=com_virtuemart&view=../../../nonexistent&tmpl=component
+/index.php?option=com_virtuemart&view=../../../configuration&tmpl=component
+/cucm-uds/version
+/ui/login
+/.well-known/acme-challenge/{{verifier_name}}
+/admin-console/login.seam?actionOutcome=/success.xhtml%3F{{marker}}%3D%23%7B{{first}}*{{second}}%7D
+/admin-console/index.seam?actionOutcome=/success.xhtml%3F{{marker}}%3D%23%7B{{first}}*{{second}}%7D
+/seam-booking/home.seam?actionOutcome=/success.xhtml%3F{{marker}}%3D%23%7B{{first}}*{{second}}%7D

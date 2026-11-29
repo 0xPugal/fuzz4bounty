@@ -51,3 +51,10 @@
 /owa/auth/logon.aspx
 /moveitisapi/moveitisapi.dll?action=capa
 /administrator/manifests/files/joomla.xml
+/dana-na/nc/nc_gina_ver.txt
+/dana-na/auth/url_admin/welcome.cgi?type=inter
+/m/
+/ui/login
+/admin/public/index.html
+/owa/
+/feed/

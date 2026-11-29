@@ -50,3 +50,8 @@
 /api/status
 /.vscode/mcp.json
 /bugtraceai
+/documents
+/auth-status
+/api/agents
+/api/healthz
+{{path}}

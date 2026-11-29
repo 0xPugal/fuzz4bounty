@@ -222,3 +222,4 @@
 /wp-content/plugins/the-events-calendar/readme.txt
 /owa/auth/logon.aspx
 /moveitisapi/moveitisapi.dll?action=capa
+/admin/public/index.html

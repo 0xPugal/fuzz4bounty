@@ -894,3 +894,5 @@
 /api/2.1/unity-catalog/catalogs
 /apis/registry/v3/system/uiConfig
 /apis/registry/v3/search/artifacts
+/api/info
+/api/connection

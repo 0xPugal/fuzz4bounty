@@ -386,3 +386,13 @@
 /api/v1/configs
 /api/v1/main/flows/{{namespace}}/ordinary
 /api/v1/main/flows/{{namespace}}/configs
+/dana-na/nc/nc_gina_ver.txt
+/dana-na/auth/url_admin/welcome.cgi?type=inter
+/m/
+/modules/mod_virtuemart_cart/mod_virtuemart_cart.xml
+/index.php?option=com_virtuemart&view=../../../nonexistent&tmpl=component
+/index.php?option=com_virtuemart&view=../../../configuration&tmpl=component
+/cucm-uds/version
+/ui/login
+/debug/vars
+/.well-known/acme-challenge/{{verifier_name}}

@@ -444,3 +444,12 @@
 /config/runtime
 /api/v2/trees
 /api/2.1/unity-catalog/catalogs
+/v1/onboarding/config
+/backend/v1/onboarding/config
+/v1/onboarding/config?token=
+/backend/v1/onboarding/config?token=
+/api/agents
+/api/healthz
+/status
+/api/info
+/api/connection

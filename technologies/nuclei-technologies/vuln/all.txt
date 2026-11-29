@@ -4520,3 +4520,14 @@
 /%5B:local:/etc%5D/passwd
 /api/4/args
 /config/runtime
+/dana-na/auth/url_admin/welcome.cgi?type=inter
+/dana-na/nc/nc_gina_ver.txt
+/parse/health
+/documents
+/auth-status
+/graph_image.php?local_graph_id=1&rra_id=0&show_source=1&graph_theme=midwinter/.
+/login_check
+/api/v2?cmd=docs&callback={{marker}}(1)
+/api/public/info/
+/api/auth/remotefacilityuser?baseurl=http://{{interactsh-url}}&username={{randstr}}&facility={{randstr}}
+/web/info.html

@@ -3,3 +3,5 @@
 /base/static/c:/windows/win.ini
 /ReportServer/Pages/ReportViewer.aspx
 /mgmnt/..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5cwindows%5cwin.ini
+/owa/
+/

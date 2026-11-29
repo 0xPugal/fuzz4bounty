@@ -12,3 +12,6 @@
 /graphiql
 /v1/graphql
 /api/v4/projects?visibility=public&per_page=1
+/console
+/actions/graphql/api
+/wp-content/plugins/wp-graphql-content-blocks/readme.txt

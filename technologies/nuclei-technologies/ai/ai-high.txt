@@ -5,3 +5,5 @@
 /organization-setup
 /
 /list_personalities?category=../..
+/api/agents
+/api/healthz

@@ -35,3 +35,7 @@
 /user/login
 /owa/auth/logon.aspx
 /moveitisapi/moveitisapi.dll?action=capa
+/dana-na/nc/nc_gina_ver.txt
+/dana-na/auth/url_admin/welcome.cgi?type=inter
+/m/
+/ui/login

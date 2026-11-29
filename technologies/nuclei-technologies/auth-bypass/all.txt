@@ -139,3 +139,10 @@
 /api/v1/main/flows/{{namespace}}/ordinary
 /api/v1/main/flows/{{namespace}}/configs
 /administrator/manifests/files/joomla.xml
+/dana-na/nc/nc_gina_ver.txt
+/documents
+/auth-status
+/v1/onboarding/config
+/backend/v1/onboarding/config
+/v1/onboarding/config?token=
+/backend/v1/onboarding/config?token=

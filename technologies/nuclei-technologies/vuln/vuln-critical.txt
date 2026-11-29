@@ -553,3 +553,8 @@
 /api/global/template/definitions
 /api/global/template/definitions?x=/api/system/status
 /%5B:local:/etc%5D/passwd
+/dana-na/auth/url_admin/welcome.cgi?type=inter
+/dana-na/nc/nc_gina_ver.txt
+/parse/health
+/documents
+/auth-status

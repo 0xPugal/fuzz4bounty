@@ -304,3 +304,13 @@
 /wp-json/gutenkit/v1
 /?rest_route=/appp/v1/system-info
 /wp-json/appp/v1/system-info
+/?action=genpdf&id=999999
+/wp-content/plugins/kirki/readme.txt
+/wp-json/ultimate-security-for-woocommerce/v1/plugin-info
+/?rest_route=/ultimate-security-for-woocommerce/v1/plugin-info
+/wp-json/ultimate-security-for-woocommerce/v1/options
+/?rest_route=/ultimate-security-for-woocommerce/v1/options
+/wp-login.php?action=members_rescue
+{{loginpath}}?robots=1
+/wp-content/plugins/wp-graphql-content-blocks/readme.txt
+/wp-json/masterstudy-lms/v2/student-courses?user=1&page=1&pp=10

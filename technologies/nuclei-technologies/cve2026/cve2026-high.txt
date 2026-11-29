@@ -77,3 +77,17 @@
 /
 /api/4/args
 /config/runtime
+/wp-json/wp/v2/pages?search=bookit&per_page=20&order=asc&orderby=date
+/wp-json/wp/v2/posts?search=bookit&per_page=20&order=asc&orderby=date
+/graph_image.php?local_graph_id=1&rra_id=0&show_source=1&graph_theme=midwinter/.
+/owa/
+/v1/onboarding/config
+/backend/v1/onboarding/config
+/v1/onboarding/config?token=
+/backend/v1/onboarding/config?token=
+/api/app-images/logo?color=red%7D%3C%2Fstyle%3E%3Cscript%3Ealert(document.domain)%3C%2Fscript%3E%3Cstyle%3Ex%7B
+/api/instance-info
+/api/agents
+/bird?q=x
+/traceroute?q=--help
+/api/healthz

@@ -422,3 +422,6 @@
 /wp-json/appp/v1/system-info
 /apis/registry/v3/system/uiConfig
 /apis/registry/v3/search/artifacts
+/playground
+/wp-content/plugins/wp-graphql-content-blocks/readme.txt
+/web/info.html

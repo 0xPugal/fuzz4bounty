@@ -186,3 +186,13 @@
 /webdynpro/dispatcher/sap.com/tc~eu~jwf~wdgp/com.sap.workflow.wdgp.general.test.JWFTestAddAssignees
 /webdynpro/resources/sap.com/tc~rtc~coll.appl.rtc~wd_chat/Chat
 /webdynpro/resources/sap.com/tc~rtc~coll.appl.rtc~wd_chat/Messages
+/dana-na/nc/nc_gina_ver.txt
+/dana-na/auth/url_admin/welcome.cgi?type=inter
+/m/
+/cucm-uds/version
+/ui/login
+/admin-console/login.seam?actionOutcome=/success.xhtml%3F{{marker}}%3D%23%7B{{first}}*{{second}}%7D
+/admin-console/index.seam?actionOutcome=/success.xhtml%3F{{marker}}%3D%23%7B{{first}}*{{second}}%7D
+/seam-booking/home.seam?actionOutcome=/success.xhtml%3F{{marker}}%3D%23%7B{{first}}*{{second}}%7D
+/admin/public/index.html
+/owa/
