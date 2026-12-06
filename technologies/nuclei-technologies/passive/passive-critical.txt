@@ -39,3 +39,4 @@
 /dana-na/auth/url_admin/welcome.cgi?type=inter
 /m/
 /ui/login
+/services/Version?method=getVersion

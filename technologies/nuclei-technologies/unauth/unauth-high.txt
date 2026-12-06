@@ -201,3 +201,13 @@
 /api/healthz
 /api/info
 /api/connection
+/{{to_lower(rand_text_alpha(8))}}
+/.git/config
+/?rest_route=/download-monitor/v1/user_reports
+/?postie=get-mail
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}
+/api/config.json
+/api/plugins.json?debug=1&with_config=yes
+/.web/

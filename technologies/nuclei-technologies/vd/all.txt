@@ -4,3 +4,4 @@
 /ui/login
 /
 /owa/
+/api/v1/version

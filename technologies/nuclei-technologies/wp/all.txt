@@ -489,3 +489,10 @@
 {{loginpath}}?robots=1
 /wp-content/plugins/wp-graphql-content-blocks/readme.txt
 /wp-json/masterstudy-lms/v2/student-courses?user=1&page=1&pp=10
+/?rest_route=/download-monitor/v1/user_reports
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}
+/wp-json/ultimate-security-for-woocommerce/v1/get-admin-emails
+/?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
+/wp-json/learnpress/v1/courses/verify-receipt

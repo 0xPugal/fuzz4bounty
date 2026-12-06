@@ -41,3 +41,6 @@
 /js/../../../../../../../../etc/passwd%00.jpg
 /installed_emanual_down.html?path=/manual/../../../etc/passwd
 /guardrails/test_custom_code
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}

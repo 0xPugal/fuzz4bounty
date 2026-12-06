@@ -315,3 +315,5 @@
 /status
 /api/info
 /api/connection
+/{{candidate_path}}
+/.web/

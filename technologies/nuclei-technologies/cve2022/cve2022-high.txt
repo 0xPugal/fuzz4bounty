@@ -73,3 +73,6 @@
 /wp-json/download-monitor/v1/user_data
 /ExportReportingManager.aspx
 /solr/solrdefault/debug/dump?param=ContentStreams&stream.url=file://{{path}}
+/Electron/download/windows/..\..\..\Http\webroot\config.json
+/Electron/download/windows/\windows\win.ini
+/?rest_route=/download-monitor/v1/user_reports

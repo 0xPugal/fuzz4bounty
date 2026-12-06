@@ -260,3 +260,6 @@
 /wd/hub/status
 /wd/hub/session
 /mdiy/dict/listExcludeApp.do?query=1&dictType=1&orderBy=1/**/or/**/updatexml(1,concat(0x7e,md5(
+/Electron/download/windows/..\..\..\Http\webroot\config.json
+/Electron/download/windows/\windows\win.ini
+/?rest_route=/download-monitor/v1/user_reports

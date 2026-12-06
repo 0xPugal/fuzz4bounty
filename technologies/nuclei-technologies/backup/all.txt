@@ -35,3 +35,4 @@
 /wp-content/uploads/wp-clone/wpclone_backup/prefix.txt
 /c/login
 /ui/
+/

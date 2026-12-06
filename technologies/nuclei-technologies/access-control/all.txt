@@ -2,3 +2,4 @@
 /wp-json
 /wp-json?
 /
+/wp-json/learnpress/v1/courses/verify-receipt

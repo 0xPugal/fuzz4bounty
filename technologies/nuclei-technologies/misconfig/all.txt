@@ -896,3 +896,5 @@
 /apis/registry/v3/search/artifacts
 /api/info
 /api/connection
+/{{candidate_path}}
+/.web/

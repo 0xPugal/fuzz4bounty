@@ -706,3 +706,4 @@
 /roller/roller-ui/oauthKeys.rol
 /roller-ui/login.rol
 /roller/roller-ui/login.rol
+/v3/api/

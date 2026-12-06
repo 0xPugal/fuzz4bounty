@@ -114,3 +114,6 @@
 /public/stream?url=http://{{interactsh-url}}/x.mp4
 /api/public/info/
 /api/auth/remotefacilityuser?baseurl=http://{{interactsh-url}}&username={{randstr}}&facility={{randstr}}
+/de2api/dekey
+/config/dump
+/operations/stat

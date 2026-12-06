@@ -3,3 +3,6 @@
 /accounts/?q=a&n=10
 /accounts/?suggest&q=a&n=10
 /apps/guests/register/{{email}}/invalid-token-12345
+/jsonapi/file/file?filter[uri.value][operator]=STARTS_WITH&filter[uri.value][value]=private%3A%2F%2F&page[limit]=0
+/fr/jsonapi/file/file?filter[uri.value][operator]=STARTS_WITH&filter[uri.value][value]=private%3A%2F%2F&page[limit]=0
+/en/jsonapi/file/file?filter[uri.value][operator]=STARTS_WITH&filter[uri.value][value]=private%3A%2F%2F&page[limit]=0

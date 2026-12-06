@@ -453,3 +453,7 @@
 /status
 /api/info
 /api/connection
+/?postie=get-mail
+/api/config.json
+/api/plugins.json?debug=1&with_config=yes
+/{{candidate_path}}

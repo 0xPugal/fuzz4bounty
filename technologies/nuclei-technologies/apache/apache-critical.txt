@@ -16,3 +16,4 @@
 /
 /tika
 /version
+/services/Version?method=getVersion

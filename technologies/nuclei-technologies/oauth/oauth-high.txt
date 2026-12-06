@@ -60,3 +60,4 @@
 /creds/auth.json
 /storage/oauth-private.key
 /storage/oauth-public.key
+/{{candidate_path}}

@@ -13,3 +13,5 @@
 /administrator/manifests/files/joomla.xml
 /admin/public/index.html
 /owa/
+/feed/
+/api/v1/version

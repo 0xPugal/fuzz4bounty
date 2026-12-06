@@ -1,3 +1,4 @@
 /h2-console/login.jsp
 
 /h2-console/
+/de2api/dekey

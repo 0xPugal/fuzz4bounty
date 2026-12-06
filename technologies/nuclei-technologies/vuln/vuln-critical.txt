@@ -558,3 +558,9 @@
 /parse/health
 /documents
 /auth-status
+/api/status
+/api/stats/overall?timeRange=7d&id=pg_class%22%20CROSS%20JOIN%20(SELECT%20CURRENT_DATE%20AS%20day,%20CAST(md5(%27{{num}}%27)%20AS%20int)%20AS%20pv,%200%20AS%20traffic)%20%22z
+/socket.io/?EIO=4&transport=polling&t=nuclei1
+/socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei2
+/socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei3
+/socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei4

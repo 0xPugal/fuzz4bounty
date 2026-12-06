@@ -223,3 +223,4 @@
 /owa/auth/logon.aspx
 /moveitisapi/moveitisapi.dll?action=capa
 /admin/public/index.html
+/public/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e/etc/passwd

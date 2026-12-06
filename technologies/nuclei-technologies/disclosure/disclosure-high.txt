@@ -49,3 +49,4 @@
 /bin/get/XWiki/LiveTableResults?outputSyntax=plain&password_class=XWiki.XWikiUsers&collist=password&password=hash:SHA-512:c
 /wp-json/wp/v2/pages?search=bookit&per_page=20&order=asc&orderby=date
 /wp-json/wp/v2/posts?search=bookit&per_page=20&order=asc&orderby=date
+/?rest_route=/download-monitor/v1/user_reports

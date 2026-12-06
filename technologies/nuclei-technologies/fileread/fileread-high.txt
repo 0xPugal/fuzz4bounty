@@ -1,0 +1,2 @@
+/{{to_lower(rand_text_alpha(8))}}
+/.git/config

@@ -161,3 +161,6 @@
 /rc/?command=shutdown&param=$(nslookup+{{randstr}}.{{interactsh-url}})
 /parse/health
 /.well-known/acme-challenge/{{verifier_name}}
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}

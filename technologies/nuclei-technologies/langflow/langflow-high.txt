@@ -1,1 +1,2 @@
 /api/v1/files/profile_pictures/../secret_key
+/api/v1/version

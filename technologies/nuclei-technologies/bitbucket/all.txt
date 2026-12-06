@@ -60,3 +60,4 @@
 /bitbucket-pipelines.yml
 /repos?visibility=public
 /bitbucket/repos?visibility=public
+/{{candidate_path}}

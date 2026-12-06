@@ -6,3 +6,4 @@
 /lam/templates/login.php
 /files/ldap.debug.txt
 /templates/config/profmanage.php
+/de2api/dekey

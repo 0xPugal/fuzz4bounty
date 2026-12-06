@@ -1,0 +1,1 @@
+/lnd-rest/btc/v1/getinfo

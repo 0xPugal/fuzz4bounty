@@ -55,3 +55,4 @@
 /keys/auth.json
 /credentials/auth.json
 /creds/auth.json
+/{{candidate_path}}

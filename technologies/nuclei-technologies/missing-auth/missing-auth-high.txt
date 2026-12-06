@@ -1,0 +1,1 @@
+/?rest_route=/download-monitor/v1/user_reports

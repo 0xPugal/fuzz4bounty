@@ -49,3 +49,4 @@
 /api/app/about/startup-info
 /login_check
 /config
+/api/v1/App/user

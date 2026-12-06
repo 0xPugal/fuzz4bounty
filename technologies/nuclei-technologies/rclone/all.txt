@@ -1,1 +1,3 @@
 /%5B:local:/etc%5D/passwd
+/config/dump
+/operations/stat

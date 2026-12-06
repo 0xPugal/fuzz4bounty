@@ -34,3 +34,4 @@
 /
 /tika
 /version
+/de2api/dekey

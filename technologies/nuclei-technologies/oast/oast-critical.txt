@@ -54,3 +54,4 @@
 /apps/richdocumentscode/proxy.php?nuclei_detect
 /apps/richdocumentscode_arm64/proxy.php?nuclei_detect
 /rc/?command=shutdown&param=$(nslookup+{{randstr}}.{{interactsh-url}})
+/de2api/dekey

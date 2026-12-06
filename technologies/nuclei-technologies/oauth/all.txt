@@ -66,3 +66,4 @@
 /.well-known/openid-configuration
 /realms/master/.well-known/openid-configuration
 /auth/realms/master/.well-known/openid-configuration
+/{{candidate_path}}

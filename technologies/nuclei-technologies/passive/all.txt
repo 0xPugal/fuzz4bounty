@@ -58,3 +58,4 @@
 /admin/public/index.html
 /owa/
 /feed/
+/services/Version?method=getVersion

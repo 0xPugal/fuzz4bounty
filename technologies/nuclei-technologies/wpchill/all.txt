@@ -1,2 +1,3 @@
 /wp-json/download-monitor/v1/user_data
 /wp-admin/admin.php?page=rsvp-admin-export
+/?rest_route=/download-monitor/v1/user_reports

@@ -6,3 +6,6 @@
 /wp-content/plugins/email-subscribers/readme.txt
 /wp-content/plugins/armember-membership/readme.txt
 /index.php?rest_route=/wp/v2/pages&per_page=100
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}

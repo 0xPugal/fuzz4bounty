@@ -1,1 +1,2 @@
 /owa/
+/api/v1/version

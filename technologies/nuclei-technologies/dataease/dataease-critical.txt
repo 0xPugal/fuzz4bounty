@@ -1,1 +1,2 @@
 /de2api/user/info
+/de2api/dekey

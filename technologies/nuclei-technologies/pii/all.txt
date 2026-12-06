@@ -1,0 +1,2 @@
+/api/v3.1/faqs
+/api/v4.0/faqs

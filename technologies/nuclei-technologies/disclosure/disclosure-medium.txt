@@ -83,3 +83,5 @@
 /webdynpro/resources/sap.com/tc~rtc~coll.appl.rtc~wd_chat/Messages
 /wp-content/plugins/kirki/readme.txt
 /wp-json/masterstudy-lms/v2/student-courses?user=1&page=1&pp=10
+/api/v3.1/faqs
+/api/v4.0/faqs

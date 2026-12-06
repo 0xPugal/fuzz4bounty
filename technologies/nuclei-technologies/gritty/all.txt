@@ -1,0 +1,4 @@
+/socket.io/?EIO=4&transport=polling&t=nuclei1
+/socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei2
+/socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei3
+/socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei4

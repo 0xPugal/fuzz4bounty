@@ -359,3 +359,7 @@
 {{loginpath}}?robots=1
 /wp-content/plugins/wp-graphql-content-blocks/readme.txt
 /wp-json/masterstudy-lms/v2/student-courses?user=1&page=1&pp=10
+/?mappress=embed&mapid={{mapid}}&otype=user&oid=1
+/wp-json/ultimate-security-for-woocommerce/v1/get-admin-emails
+/?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
+/wp-json/learnpress/v1/courses/verify-receipt

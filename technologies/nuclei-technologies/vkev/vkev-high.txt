@@ -325,3 +325,12 @@
 /admin/public/index.html
 /graph_image.php?local_graph_id=1&rra_id=0&show_source=1&graph_theme=midwinter/.
 /owa/
+/config.dat
+/{{to_lower(rand_text_alpha(8))}}
+/.git/config
+/Electron/download/windows/..\..\..\Http\webroot\config.json
+/Electron/download/windows/\windows\win.ini
+/?rest_route=/download-monitor/v1/user_reports
+/public/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e/etc/passwd
+/feed/
+/api/v1/version

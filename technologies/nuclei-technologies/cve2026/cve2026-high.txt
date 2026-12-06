@@ -91,3 +91,15 @@
 /bird?q=x
 /traceroute?q=--help
 /api/healthz
+/?postie=get-mail
+/config/dump
+/operations/stat
+/feed/
+/cards/_static_/../../../../../../../../../../../../etc/passwd
+/local/custom_ui/../../../../../../../../../../../../etc/passwd
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}
+/api/config.json
+/api/plugins.json?debug=1&with_config=yes
+/api/v1/version

