@@ -317,3 +317,6 @@
 /api/connection
 /{{candidate_path}}
 /.web/
+/api/v1/database/export
+/silk/
+/onboarding

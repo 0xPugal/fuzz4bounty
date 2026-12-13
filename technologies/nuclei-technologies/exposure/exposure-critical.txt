@@ -28,3 +28,5 @@
 
 /h2-console/
 /lnd-rest/btc/v1/getinfo
+/core/install.php
+/

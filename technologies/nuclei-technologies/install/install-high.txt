@@ -81,3 +81,5 @@
 /setup/install.php
 /install/page_start.php
 /status
+/api/info
+/onboarding

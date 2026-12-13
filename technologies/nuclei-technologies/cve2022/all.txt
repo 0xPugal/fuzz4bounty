@@ -263,3 +263,4 @@
 /Electron/download/windows/..\..\..\Http\webroot\config.json
 /Electron/download/windows/\windows\win.ini
 /?rest_route=/download-monitor/v1/user_reports
+//one/siteinfo.php

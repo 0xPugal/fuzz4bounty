@@ -1,1 +1,2 @@
 /sites/all/libraries/elfinder/connectors/php/connector.php
+/core/install.php

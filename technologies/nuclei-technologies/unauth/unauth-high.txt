@@ -211,3 +211,7 @@
 /api/config.json
 /api/plugins.json?debug=1&with_config=yes
 /.web/
+/{{rand_text_alpha(10)}}
+/static/..%2F..%2F..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
+/silk/
+/status

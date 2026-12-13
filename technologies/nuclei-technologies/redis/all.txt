@@ -1,3 +1,5 @@
 /#/login
 /redis.conf
 /metrics
+
+/0/data/queues.json

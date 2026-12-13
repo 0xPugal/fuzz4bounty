@@ -8,3 +8,4 @@
 /js/elFinder.version.js
 /dashboard.html
 /
+/openidm/info/version

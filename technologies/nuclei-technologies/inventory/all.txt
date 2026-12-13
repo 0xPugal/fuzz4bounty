@@ -1,2 +1,3 @@
 /api/
 /api/v1/status
+/openidm/info/version

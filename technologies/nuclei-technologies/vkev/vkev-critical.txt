@@ -403,3 +403,11 @@
 /static/plugins/ep_etherpad-lite/static/..%5C..%5C..%5C..%5C..%5C..%5C..%5Cetc/passwd
 /lnd-rest/btc/v1/getinfo
 /services/Version?method=getVersion
+/solr/admin/configs?action=UPLOAD&name={{cfgname}}
+/solr/admin/configs?action=LIST&wt=json&omitHeader=true
+/log_proxy?url=http://{{interactsh-url}}
+/AdminPage/conf/runCmd?cmd=id
+/core/install.php
+/wp-content/plugins/the-events-calendar/readme.txt
+/wp-json/tribe/events/v1/events?per_page=1&status=publish
+/openidm/info/version

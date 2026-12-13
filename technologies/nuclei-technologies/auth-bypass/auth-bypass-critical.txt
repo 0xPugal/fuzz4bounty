@@ -85,3 +85,5 @@
 /documents
 /auth-status
 /
+/AdminPage/conf/runCmd?cmd=id
+/api/v1/version

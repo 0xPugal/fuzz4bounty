@@ -9,3 +9,4 @@
 /data/db.sqlite
 /kanboard/data/db.sqlite
 /.sqlite_history
+/status

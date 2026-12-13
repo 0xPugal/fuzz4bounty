@@ -12,3 +12,4 @@
 /opennms/index.jsp
 /opennms/dashboard.jsp
 /opennms/
+/api/studies

@@ -548,3 +548,16 @@
 /api/plugins.json?debug=1&with_config=yes
 /.web/
 /?mappress=embed&mapid={{mapid}}&otype=user&oid=1
+/AdminPage/conf/runCmd?cmd=id
+/uploads/..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
+/uploads/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2fetc%2fpasswd
+/wp-content/plugins/the-events-calendar/readme.txt
+/wp-json/tribe/events/v1/events?per_page=1&status=publish
+/{{rand_text_alpha(10)}}
+/static/..%2F..%2F..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
+/silk/
+/status
+/api/main
+/api/nodes/{{task_id}}
+/api/studies
+/0/data/queues.json

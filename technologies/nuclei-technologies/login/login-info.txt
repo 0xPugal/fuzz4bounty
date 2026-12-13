@@ -354,3 +354,4 @@
 /api/
 /api/health
 /crowd/console/login.action
+/api/info

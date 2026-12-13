@@ -21,3 +21,4 @@
 /media/
 /index.php
 /django-admin/
+/silk/

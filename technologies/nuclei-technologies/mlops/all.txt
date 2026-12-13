@@ -1,2 +1,4 @@
 /katib/
 /
+/dashboard
+/api/studies

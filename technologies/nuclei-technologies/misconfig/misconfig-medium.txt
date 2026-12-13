@@ -183,3 +183,5 @@
 /indexes
 /apis/registry/v3/system/uiConfig
 /apis/registry/v3/search/artifacts
+/api/studies
+/0/data/queues.json

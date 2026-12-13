@@ -20,3 +20,4 @@
 /.prisma/schema.prisma
 /api/info
 /api/connection
+/status

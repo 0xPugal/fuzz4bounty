@@ -37,3 +37,4 @@
 /dashboard/index.html
 /pdb/query/v4/facts
 /
+/api/studies

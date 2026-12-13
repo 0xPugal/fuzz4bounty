@@ -19,3 +19,4 @@
 /.terraformrc
 /terraform.rc
 /playground
+/api/v1/version

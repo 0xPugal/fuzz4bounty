@@ -4,3 +4,5 @@
 /.gem/credentials.yaml
 /.terraformrc
 /terraform.rc
+
+/api/v1/version

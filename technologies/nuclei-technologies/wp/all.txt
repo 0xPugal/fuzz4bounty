@@ -496,3 +496,4 @@
 /wp-json/ultimate-security-for-woocommerce/v1/get-admin-emails
 /?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
 /wp-json/learnpress/v1/courses/verify-receipt
+/wp-json/tribe/events/v1/events?per_page=1&status=publish

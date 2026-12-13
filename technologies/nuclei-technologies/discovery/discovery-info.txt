@@ -1434,3 +1434,5 @@
 /js/elFinder.version.js
 /api/sonicos/is-sslvpn-enabled
 /.web/
+/app/
+/api/info

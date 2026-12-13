@@ -898,3 +898,8 @@
 /api/connection
 /{{candidate_path}}
 /.web/
+/api/v1/database/export
+/silk/
+/onboarding
+/api/studies
+/0/data/queues.json

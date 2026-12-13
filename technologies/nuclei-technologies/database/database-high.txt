@@ -7,3 +7,4 @@
 /kanboard/data/db.sqlite
 /api/info
 /api/connection
+/status

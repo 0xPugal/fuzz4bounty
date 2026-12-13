@@ -86,3 +86,4 @@
 /wp-content/cache/log/000000/minify.log
 /wp-content/plugins/forms-for-campaign-monitor/forms/views/admin/create.php
 /wp-content/plugins/the-events-calendar/readme.txt
+?url=ws://example.com/

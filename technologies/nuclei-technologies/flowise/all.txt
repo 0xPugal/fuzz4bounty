@@ -3,3 +3,5 @@
 /api/v1/nvidia-nim/get-token
 /
 /api/v1/chatflows
+
+/api/v1/version

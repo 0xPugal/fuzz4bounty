@@ -6,3 +6,4 @@
 /setup/install.php
 /install/2
 /install
+/core/install.php

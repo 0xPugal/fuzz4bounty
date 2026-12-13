@@ -174,3 +174,5 @@
 /syncope-console/login?notificationMessage={{str}}%27%2Balert%28document.domain%29%2B%27
 /syncope-enduser/?notificationMessage={{str}}%27%2Balert%28document.domain%29%2B%27
 /services/Version?method=getVersion
+/solr/admin/configs?action=UPLOAD&name={{cfgname}}
+/solr/admin/configs?action=LIST&wt=json&omitHeader=true
