@@ -9,3 +9,4 @@
 /landingpage/
 
 /webstation/
+/evox/about

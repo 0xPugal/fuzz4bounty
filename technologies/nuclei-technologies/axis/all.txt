@@ -5,3 +5,7 @@
 /view/viewer_index.shtml
 /pics/logo_70x29px.gif
 /services/Version?method=getVersion
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/

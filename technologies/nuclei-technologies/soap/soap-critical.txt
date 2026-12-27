@@ -1,0 +1,4 @@
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/

@@ -437,3 +437,5 @@
 /v3/api/
 /api/info
 /-/static/ui-options.js
+/@login
+/console

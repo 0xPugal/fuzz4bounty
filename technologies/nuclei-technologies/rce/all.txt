@@ -353,3 +353,8 @@
 /%3f
 /faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))
 /cas/login
+/lucee/Admin.cfc?method=invoke&returnFormat=json&argumentCollection=%7B%22type%22:%22web%22,%22password%22:%22%20%22,%22attributeCollection%22:%7B%22action%22:%22getserverextensions%22,%22returnVariable%22:%22result%22%7D%7D
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/

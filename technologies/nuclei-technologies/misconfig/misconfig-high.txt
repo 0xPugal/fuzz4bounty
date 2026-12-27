@@ -320,3 +320,4 @@
 /api/v1/database/export
 /silk/
 /onboarding
+/api/agents

@@ -3,3 +3,4 @@
 /InvalidAccount.jsp
 /favicon.ico
 /
+/lb-faveo/css/faveo-css.css

@@ -183,3 +183,7 @@
 /api/nodes/{{task_id}}
 /api/studies
 /0/data/queues.json
+/lb-faveo/css/faveo-css.css
+/ui/
+/api/v1/main/flows/{{namespace}}/{{flow_id}}
+/api/v1/main/executions/webhook/{{namespace}}/{{flow_id}}/{{randstr}}

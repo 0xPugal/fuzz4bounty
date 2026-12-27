@@ -50,3 +50,4 @@
 /login_check
 /config
 /api/v1/App/user
+/api/channels/idsAndNames

@@ -1,3 +1,4 @@
 /explore/repos
 
 /api/v1/version
+/user/login

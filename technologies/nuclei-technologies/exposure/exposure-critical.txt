@@ -30,3 +30,8 @@
 /lnd-rest/btc/v1/getinfo
 /core/install.php
 /
+/jsonapi/entity_view_display/entity_view_display
+/jsonapi/entity_view_display/entity_view_display/{{omitted_uuid}}
+/jsonapi/entity_form_display/entity_form_display
+/jsonapi/entity_form_display/entity_form_display/{{omitted_uuid}}
+/lucee/Admin.cfc?method=invoke&returnFormat=json&argumentCollection=%7B%22type%22:%22web%22,%22password%22:%22%20%22,%22attributeCollection%22:%7B%22action%22:%22getserverextensions%22,%22returnVariable%22:%22result%22%7D%7D

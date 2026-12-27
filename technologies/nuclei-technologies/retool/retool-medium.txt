@@ -1,0 +1,2 @@
+/custom-component-collections.html
+/{{js_bundle}}

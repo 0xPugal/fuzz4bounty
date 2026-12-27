@@ -143,3 +143,12 @@
 /search/%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D/
 /faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))
 /wp-content/plugins/kirki/readme.txt
+/core/install.php
+/jsonapi/entity_view_display/entity_view_display
+/jsonapi/entity_view_display/entity_view_display/{{omitted_uuid}}
+/jsonapi/entity_form_display/entity_form_display
+/jsonapi/entity_form_display/entity_form_display/{{omitted_uuid}}
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/

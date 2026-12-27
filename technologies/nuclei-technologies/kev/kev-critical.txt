@@ -129,3 +129,11 @@
 /api/v2.0/cmdb/system/admin
 /%3f
 /fmi/xml/fmresultset.dtd
+/jsonapi/entity_view_display/entity_view_display
+/jsonapi/entity_view_display/entity_view_display/{{omitted_uuid}}
+/jsonapi/entity_form_display/entity_form_display
+/jsonapi/entity_form_display/entity_form_display/{{omitted_uuid}}
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/

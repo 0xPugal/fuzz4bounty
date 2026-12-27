@@ -1,2 +1,3 @@
 /parse/health
 /parse/classes/_SCHEMA/{{probe}}
+/lb-faveo/css/faveo-css.css

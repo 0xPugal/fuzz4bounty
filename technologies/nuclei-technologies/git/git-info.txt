@@ -8,3 +8,4 @@
 /wp-content/themes/.git/config
 /
 /cgit/
+/user/login

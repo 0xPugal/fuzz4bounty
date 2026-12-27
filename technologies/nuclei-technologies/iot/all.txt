@@ -122,3 +122,4 @@
 /sign_in
 /skServer/serialports
 /signalk/v2/api/resources/routes/..%2F..%2F..%2F..%2Fpackage.json
+/evox/about

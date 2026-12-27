@@ -570,3 +570,17 @@
 /parse/classes/_SCHEMA/{{probe}}
 /api/store_list?latitude=1)%2Bupdatexml(1,concat(0x7e,md5({{num}})),1)%2B(1&longitude=1
 /api/action/datastore_search_sql?sql=SELECT+ts_rewrite(%27a%27::tsquery,+%27SELECT+%27%27a%27%27::tsquery,+(SELECT+current_database())::tsquery%27)
+/core/install.php
+/jsonapi/entity_view_display/entity_view_display
+/jsonapi/entity_view_display/entity_view_display/{{omitted_uuid}}
+/jsonapi/entity_form_display/entity_form_display
+/jsonapi/entity_form_display/entity_form_display/{{omitted_uuid}}
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/
+/api/rojo
+/lb-faveo/css/faveo-css.css
+/ui/
+/api/v1/main/flows/{{namespace}}/{{flow_id}}
+/api/v1/main/executions/webhook/{{namespace}}/{{flow_id}}/{{randstr}}

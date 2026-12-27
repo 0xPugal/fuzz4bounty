@@ -2,3 +2,6 @@
 /api/v1/configs
 /api/v1/main/flows/{{namespace}}/ordinary
 /api/v1/main/flows/{{namespace}}/configs
+/ui/
+/api/v1/main/flows/{{namespace}}/{{flow_id}}
+/api/v1/main/executions/webhook/{{namespace}}/{{flow_id}}/{{randstr}}

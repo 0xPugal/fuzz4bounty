@@ -916,3 +916,4 @@
 /.web/
 /app/
 /api/info
+/@login

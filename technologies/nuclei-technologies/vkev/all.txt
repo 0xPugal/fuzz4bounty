@@ -1013,3 +1013,16 @@
 /api/v1/tenants/current
 /api/v1/consolidated-api/view
 /api/v1/users/features
+/api/channels/idsAndNames
+/jsonapi/entity_view_display/entity_view_display
+/jsonapi/entity_view_display/entity_view_display/{{omitted_uuid}}
+/jsonapi/entity_form_display/entity_form_display
+/jsonapi/entity_form_display/entity_form_display/{{omitted_uuid}}
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/
+/?rest_route=/woocommerce-gateway-nexi-xpay/googlepay/panonly/1&id=1</script><img%20src=x%20onerror=alert(document.domain)>
+/wp-login.php
+/horde/util/barcode.php?type=../../../../../../../../../../../etc/./passwd%00
+/portal/displayAPSForm.action?debug=command&expression={{first}}*{{second}}

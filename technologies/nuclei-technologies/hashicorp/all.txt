@@ -9,3 +9,4 @@
 /v1/sys/seal-status
 /v1/health/service/consul
 /ui/jobs
+/

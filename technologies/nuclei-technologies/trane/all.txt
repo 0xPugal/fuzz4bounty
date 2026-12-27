@@ -1,1 +1,2 @@
 /hui/index.html
+/evox/about

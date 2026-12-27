@@ -98,3 +98,5 @@
 /wp-content/plugins/wpforms-lite/readme.txt
 /wp-content/plugins/wps-hide-login/readme.txt
 /wp-content/plugins/wpvivid-backuprestore/readme.txt
+/wp-content/plugins/hostinger-reach/readme.txt
+/wp-content/plugins/sg-ai-studio/readme.txt

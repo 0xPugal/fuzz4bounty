@@ -85,3 +85,6 @@
 /wp-json/masterstudy-lms/v2/student-courses?user=1&page=1&pp=10
 /api/v3.1/faqs
 /api/v4.0/faqs
+/ui/
+/api/v1/main/flows/{{namespace}}/{{flow_id}}
+/api/v1/main/executions/webhook/{{namespace}}/{{flow_id}}/{{randstr}}
